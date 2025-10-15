@@ -1,0 +1,45 @@
+@import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@400..900&display=swap');
+body {
+   margin: 0;
+   padding: 0;
+   box-sizing: border-box;
+   text-align: center;
+   background-image: url('images/rain.gif');
+   background-repeat: no-repeat;
+   background-size: cover;
+   background-position: center;
+   background-attachment: fixed;
+   height: 100vh;
+   font-family: "Orbitron", sans-serif;
+   text-align: center;
+   overflow: hidden;
+}
+.main_logo {
+   width: 150px;
+}
+
+ #clock {
+      padding: 20px 40px;
+      border-radius: 15px;
+       max-height: 80vh;
+      font-size: 12vw;
+      color: #731B22;
+      text-shadow: #FFF 0px 0px 5px, #FFF 0px 0px 10px, #FFF 0px 0px 15px, #FF2D95 0px 0px 20px, #FF2D95 0px 0px 30px, #FF2D95 0px 0px 40px, #FF2D95 0px 0px 50px, #FF2D95 0px 0px 75px;
+}
+
+.title {
+   font-size: 30px;
+   color: #EDC749;
+}
+
+.container {
+   height: 100vh;
+   display: flex;
+   flex-direction: column;
+   justify-content: center;
+   align-items: center;
+}
+
+img {
+   width: 200px;
+}
